@@ -1,7 +1,7 @@
 # KPI-Architecture-Labs
 
 Laboratory works for the **Software Requirements Modeling and Analysis** course (KPI).  
-All five assignments follow a single domain — a **Gaming Items Marketplace** — building a traceable set of artifacts from data modeling to system architecture.
+All five assignments follow a single domain - a **Gaming Items Marketplace** - building a traceable set of artifacts from data modeling to system architecture.
 
 ## Overview
 
@@ -87,5 +87,5 @@ Each lab was developed in a separate feature branch and merged via Pull Request.
 ## Course Summary
 
 - **Laboratory Works (1–5):** 80/80
-- **Module Control Work (MKR):** 20/20 — 5 case-study tasks covering requirements analysis, ER, Use Case, Sequence, BPMN, and Component modeling
+- **Module Control Work (MCW):** 20/20 - 5 case-study tasks covering requirements analysis, ER, Use Case, Sequence, BPMN, and Component modeling
 - **Final Result:** 100/100 (course completed)
